@@ -14,8 +14,14 @@ int main() {
 
     StarCatalog catalog;
     std::cout << "Loading Star Catalog..." << std::endl;
-    if (!catalog.LoadCatalog("../data/hyg_v42.csv")) {
-        std::cerr << "FAILED to load stars.csv! Please check the file path." << std::endl;
+    // Full csv
+    // if (!catalog.LoadCatalog("../data/hyg_v42.csv")) {
+    //     std::cerr << "FAILED to load! Please check the file path." << std::endl;
+    //     return -1;
+    // }
+    // Pre-filtered version
+    if (!catalog.LoadCatalog("../data/stars.csv")) {
+        std::cerr << "FAILED to load! Please check the file path." << std::endl;
         return -1;
     }
 

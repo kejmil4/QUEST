@@ -19,7 +19,7 @@ To build and run this project, you will need:
 *   C++20 compatible compiler (GCC, Clang, or MSVC)
 *   [CMake](https://cmake.org/) (VERSION 3.20 or higher)
 *   [Eigen3](https://eigen.tuxfamily.org/) (For heavy linear algebra)
-*   A star catalog CSV file (e.g., the HYG Database) placed in the build directory.
+*   A star catalog CSV file (e.g., the HYG Database) placed in the data directory, a pre-filtered version is located there already
 
 ## ⚙️ Build Instructions
 
