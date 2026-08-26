@@ -10,6 +10,7 @@ add_executable(QUEST
         src/main.cpp
         src/Star.cpp
         src/StarCatalog.cpp
+        src/CameraModel.cpp
 
 )
 
