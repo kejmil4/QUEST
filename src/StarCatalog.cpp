@@ -1,6 +1,7 @@
 #include "../include/StarCatalog.h"
 #include <sstream>
 #include <stdexcept>
+#include <iostream>
 
 StarCatalog::StarCatalog() {}
 
@@ -38,7 +39,7 @@ bool StarCatalog::parseLine(const std::string& line, std::string& id, double& ra
 
         std::getline(lineStream, cell, ',');
         if (cell.empty()) return false;
-        ra = std::stod(cell);
+        ra = std::stod(cell) * 15.0;
 
         std::getline(lineStream, cell, ',');
         if (cell.empty()) return false;

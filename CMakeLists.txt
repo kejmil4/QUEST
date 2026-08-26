@@ -11,6 +11,8 @@ add_executable(QUEST
         src/Star.cpp
         src/StarCatalog.cpp
         src/CameraModel.cpp
+        src/StarMatcher.cpp
+        src/QuestSolver.cpp
 
 )
 
